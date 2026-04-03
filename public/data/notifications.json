@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "type": "system",
+    "title": "Linh đã hủy đơn hàng SON146201. Lý do hủy: Lý do khác",
+    "createdAt": "2024-06-21T09:26:00Z",
+    "isRead": false
+  },
+  {
+    "id": "2",
+    "type": "system",
+    "title": "Đơn hàng SON146201 được thanh toán 418,000 VND thành công bằng phương thức Tiền mặt",
+    "createdAt": "2024-06-21T09:25:00Z",
+    "isRead": false
+  },
+  {
+    "id": "3",
+    "type": "system",
+    "title": "Đơn hàng SON146201 được mua bởi Khách lẻ qua nguồn đơn POS",
+    "createdAt": "2024-06-21T09:23:00Z",
+    "isRead": true
+  },
+  {
+    "id": "4",
+    "type": "news",
+    "title": "Tin tức mới: Cập nhật hệ thống",
+    "createdAt": "2024-06-20T10:00:00Z",
+    "isRead": false
+  },
+  {
+    "id": "5",
+    "type": "promotion",
+    "title": "Khuyến mãi tháng 6: Giảm giá 50% cho tất cả sản phẩm",
+    "createdAt": "2024-06-19T11:00:00Z",
+    "isRead": true
+  },
+  {
+    "id": "6",
+    "type": "system",
+    "title": "Đơn hàng SON146202 được giao thành công",
+    "createdAt": "2024-06-21T10:00:00Z",
+    "isRead": false
+  },
+  {
+    "id": "7",
+    "type": "system",
+    "title": "Đơn hàng SON146203 đã được xác nhận",
+    "createdAt": "2024-06-21T10:05:00Z",
+    "isRead": false
+  },
+  {
+    "id": "8",
+    "type": "system",
+    "title": "Đơn hàng SON146204 đang được vận chuyển",
+    "createdAt": "2024-06-21T10:10:00Z",
+    "isRead": false
+  }
+]

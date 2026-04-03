@@ -1,0 +1,6 @@
+{
+  "userRoles": {
+    "admin": [{ "username": "admin", "roleId": 1 }],
+    "demo": [{ "username": "demo", "roleId": 3 }]
+  }
+}

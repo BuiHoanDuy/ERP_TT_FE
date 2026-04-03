@@ -1,0 +1,69 @@
+{
+  "branches": [
+    {
+      "id": "1",
+      "name": "Phú Lợi",
+      "address": "342 đường Phú Lợi",
+      "status": "active",
+      "action": "Quản lý kho",
+      "isDefault": true,
+      "hasWarehouse": true
+    },
+    {
+      "id": "2",
+      "name": "Lái Thiêu",
+      "address": "112 Nguyễn Văn Tiết",
+      "status": "active",
+      "action": "Quản lý kho",
+      "hasWarehouse": true
+    },
+    {
+      "id": "3",
+      "name": "Ngô Quyền",
+      "address": "61 Ngô Quyền",
+      "status": "active",
+      "action": "Quản lý kho",
+      "hasWarehouse": true
+    }
+  ],
+  "mockStats": {
+    "total": 3,
+    "activeWarehouses": 3,
+    "inactiveWarehouses": 0
+  },
+  "provinces": [
+    { "code": "BD", "name": "Bình Dương" },
+    { "code": "HCM", "name": "Hồ Chí Minh" },
+    { "code": "HN", "name": "Hà Nội" },
+    { "code": "DN", "name": "Đà Nẵng" },
+    { "code": "CT", "name": "Cần Thơ" },
+    { "code": "NT", "name": "Nha Trang" },
+    { "code": "VT", "name": "Vũng Tàu" }
+  ],
+  "districts": [
+    { "code": "TDM", "name": "Thủ Dầu Một", "provinceCode": "BD" },
+    { "code": "TA", "name": "Thuận An", "provinceCode": "BD" },
+    { "code": "DAN", "name": "Dĩ An", "provinceCode": "BD" },
+    { "code": "BT", "name": "Bến Cát", "provinceCode": "BD" },
+    { "code": "Q1", "name": "Quận 1", "provinceCode": "HCM" },
+    { "code": "Q3", "name": "Quận 3", "provinceCode": "HCM" },
+    { "code": "Q7", "name": "Quận 7", "provinceCode": "HCM" },
+    { "code": "HK", "name": "Hoàn Kiếm", "provinceCode": "HN" },
+    { "code": "BH", "name": "Ba Đình", "provinceCode": "HN" },
+    { "code": "HD", "name": "Hải Châu", "provinceCode": "DN" }
+  ],
+  "wards": [
+    { "code": "PL", "name": "Phú Lợi", "districtCode": "TDM" },
+    { "code": "HT", "name": "Hiệp Thành", "districtCode": "TDM" },
+    { "code": "CN", "name": "Chánh Nghĩa", "districtCode": "TDM" },
+    { "code": "LT", "name": "Lái Thiêu", "districtCode": "TA" },
+    { "code": "AP", "name": "An Phú", "districtCode": "TA" },
+    { "code": "TG", "name": "Thuận Giao", "districtCode": "TA" },
+    { "code": "BTV", "name": "Bến Thành", "districtCode": "Q1" },
+    { "code": "KH", "name": "Khánh hội", "districtCode": "Q3" },
+    { "code": "PH", "name": "Phú Hội", "districtCode": "Q7" },
+    { "code": "HDN", "name": "Hàng Đào", "districtCode": "HK" },
+    { "code": "BDH", "name": "Ba Đình", "districtCode": "BH" },
+    { "code": "HC", "name": "Hải Châu 1", "districtCode": "HD" }
+  ]
+}

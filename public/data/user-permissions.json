@@ -1,0 +1,62 @@
+{
+  "userPermissions": {
+    "demo": [
+      {
+        "username": "demo",
+        "menuId": "Bán hàng-Báo cáo Bán hàng-Bảng kê bán hàng",
+        "viewRight": true,
+        "insertRight": false,
+        "updateRight": false,
+        "deleteRight": true,
+        "limitedPrint": 0
+      },
+      {
+        "username": "demo",
+        "menuId": "Bán hàng-Báo cáo Bán hàng-Bảng kê bán hàng nhóm theo chỉ tiêu",
+        "viewRight": true,
+        "insertRight": false,
+        "updateRight": false,
+        "deleteRight": true,
+        "limitedPrint": 0
+      },
+      {
+        "username": "demo",
+        "menuId": "Bán hàng-Báo cáo Bán hàng-Tổng hợp bán hàng",
+        "viewRight": true,
+        "insertRight": false,
+        "updateRight": false,
+        "deleteRight": false,
+        "limitedPrint": 0
+      },
+      {
+        "username": "demo",
+        "menuId": "Bán hàng-Báo cáo Công nợ phải thu-Bảng kê hóa đơn phải thu",
+        "viewRight": true,
+        "insertRight": true,
+        "updateRight": true,
+        "deleteRight": true,
+        "limitedPrint": 0
+      }
+    ],
+    "KETOAN1": [
+      {
+        "username": "KETOAN1",
+        "menuId": "Bán hàng-Số liệu-Đơn đặt hàng",
+        "viewRight": true,
+        "insertRight": true,
+        "updateRight": true,
+        "deleteRight": true,
+        "limitedPrint": 0
+      },
+      {
+        "username": "KETOAN1",
+        "menuId": "Bán hàng-Số liệu-Phiếu xuất bán hàng",
+        "viewRight": true,
+        "insertRight": true,
+        "updateRight": true,
+        "deleteRight": false,
+        "limitedPrint": 0
+      }
+    ]
+  }
+}

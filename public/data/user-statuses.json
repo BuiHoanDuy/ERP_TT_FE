@@ -1,0 +1,8 @@
+{
+  "statuses": [
+    { "statusId": 1, "statusName": "Active" },
+    { "statusId": 2, "statusName": "Inactive" },
+    { "statusId": 3, "statusName": "Pending" },
+    { "statusId": 4, "statusName": "Suspended" }
+  ]
+}

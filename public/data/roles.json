@@ -1,0 +1,75 @@
+[
+  {
+    "id": "role_001",
+    "name": "admin",
+    "description": "Administrator with full system access",
+    "permissions": [
+      "users:read",
+      "users:write",
+      "users:delete",
+      "departments:read",
+      "departments:write",
+      "reports:read",
+      "reports:write",
+      "settings:manage"
+    ],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-06-20T14:30:00Z"
+  },
+  {
+    "id": "role_002",
+    "name": "manager",
+    "description": "Manager with access to team management and reports",
+    "permissions": [
+      "users:read",
+      "users:write",
+      "departments:read",
+      "reports:read",
+      "reports:write"
+    ],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-06-20T14:30:00Z"
+  },
+  {
+    "id": "role_003",
+    "name": "user",
+    "description": "Standard user with limited access",
+    "permissions": ["users:read", "departments:read", "reports:read"],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-06-20T14:30:00Z"
+  },
+  {
+    "id": "role_001",
+    "name": "admin4",
+    "description": "Administrator with full system access",
+    "permissions": [
+      "users:read",
+      "users:write",
+      "users:delete",
+      "departments:read",
+      "departments:write",
+      "reports:read",
+      "reports:write",
+      "settings:manage"
+    ],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-06-20T14:30:00Z"
+  },
+  {
+    "id": "role_001",
+    "name": "admin3",
+    "description": "Administrator with full system access",
+    "permissions": [
+      "users:read",
+      "users:write",
+      "users:delete",
+      "departments:read",
+      "departments:write",
+      "reports:read",
+      "reports:write",
+      "settings:manage"
+    ],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-06-20T14:30:00Z"
+  }
+]
